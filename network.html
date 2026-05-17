@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мережева структура</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Мережева структура веб-сайту</h1>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="linear1.html">Лінійна структура</a>
+    <a href="hierarchy.html">Ієрархічна</a>
+    <a href="hybrid.html">Гібридна</a>
+    <a href="network.html">Мережева</a>
+    <a href="contacts.html">Висновок</a>
+</nav>
+
+<main>
+    <h2>Приклад мережевої структури</h2>
+
+    <p>
+        Мережева структура означає, що сторінки сайту мають багато переходів між собою.
+        Користувач може сам обирати маршрут перегляду інформації.
+    </p>
+
+    <div class="diagram">
+        <a class="box" href="index.html">Головна</a>
+        <a class="box" href="education.html">Освіта</a>
+        <a class="box" href="business.html">Бізнес</a>
+        <a class="box" href="security.html">Безпека</a>
+        <a class="box" href="online-courses.html">Онлайн-курси</a>
+        <a class="box" href="ecommerce.html">E-commerce</a>
+        <a class="box" href="data-protection.html">Захист даних</a>
+        <a class="box" href="contacts.html">Висновок</a>
+    </div>
+
+    <h2>Переходи між сторінками</h2>
+
+    <table>
+        <tr>
+            <th>Сторінка</th>
+            <th>Можливі переходи</th>
+        </tr>
+
+        <tr>
+            <td>Освіта</td>
+            <td>
+                <a href="business.html">Бізнес</a>,
+                <a href="security.html">Безпека</a>,
+                <a href="online-courses.html">Онлайн-курси</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Бізнес</td>
+            <td>
+                <a href="education.html">Освіта</a>,
+                <a href="security.html">Безпека</a>,
+                <a href="ecommerce.html">E-commerce</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Безпека</td>
+            <td>
+                <a href="education.html">Освіта</a>,
+                <a href="business.html">Бізнес</a>,
+                <a href="data-protection.html">Захист даних</a>
+            </td>
+        </tr>
+    </table>
+</main>
+
+</body>
+</html>

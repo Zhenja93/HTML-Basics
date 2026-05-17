@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef4f8;
+    color: #243044;
+    line-height: 1.6;
+}
+
+header {
+    background: #1f5f8b;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav {
+    background: #174866;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    background: #2c7daf;
+    padding: 10px 15px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #45a3d4;
+}
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #1f5f8b;
+    border-bottom: 2px solid #d9e8f4;
+    padding-bottom: 8px;
+}
+
+.card {
+    background: #f6fbff;
+    border-left: 5px solid #2c7daf;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.item {
+    background: #e6f4fb;
+    border: 1px solid #b7dceb;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #a7bed1;
+    padding: 10px;
+}
+
+th {
+    background: #2c7daf;
+    color: white;
+}
+
+.diagram {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.box {
+    display: inline-block;
+    background: #49abc2;
+    color: white;
+    font-weight: bold;
+    padding: 18px 25px;
+    border-radius: 12px;
+    margin: 8px;
+    min-width: 130px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.arrow {
+    font-size: 26px;
+    color: #1f5f8b;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.btn {
+    background: #1f5f8b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #607080;
+}
